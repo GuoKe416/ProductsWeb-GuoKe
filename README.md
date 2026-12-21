@@ -3,13 +3,13 @@
 [![GitHub Stars](https://img.shields.io/github/stars/GuoKe416/ProductsWeb-GuoKe?style=social)](https://github.com/GuoKe416/ProductsWeb-GuoKe/stargazers)  
 [![star](https://gitee.com/hyk0416/ProductsWeb-GuoKe/badge/star.svg?theme=dark)](https://gitee.com/hyk0416/ProductsWeb-GuoKe/stargazers)
 [![GitHub Contributors](https://img.shields.io/github/contributors/GuoKe416/ProductsWeb-GuoKe?style=social)](https://github.com/GuoKe416/ProductsWeb-GuoKe/graphs/contributors)  
-[![GitHub License](https://img.shields.io/github/license/GuoKe416/ProductsWeb-GuoKe)](https://github.com/GuoKe416/ProductsWeb-GuoKe/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 商品文件库管理系统是一个专为团队组织设计的商品资料管理平台，用于存储、管理和查询商品的文件、图片和相关信息。通过简单直观的界面，帮助团队组织高效组织和获取商品资料。
 
 ## 🚀免责声明
- - 这个项目免费开源，不存在收费。
- - 本系统仅供学习和技术研究使用，不得用于任何非法行为。
+ - 本项目免费提供源代码，不收取使用费用，使用须遵守 [MITNC-1.0](LICENSE)。
+ - 本系统可依据 [MITNC-1.0](LICENSE) 使用、修改和分发，不得用于任何非法行为。
  - 本系统的作者不对本系统的安全性、完整性、可靠性、有效性、正确性或适用性做任何明示或暗示的保证，也不对本系统的使用或滥用造成的任何直接或间接的损失、责任、索赔、要求或诉讼承担任何责任。
  - 本系统的作者保留随时修改、更新、删除或终止本系统的权利，无需事先通知或承担任何义务。
  - 本系统的使用者应遵守相关法律法规，尊重版权和隐私，不得侵犯其他第三方的合法权益，不得从事任何违法或不道德的行为。
@@ -99,7 +99,7 @@
 
 ## 💻许可证
 
-本项目采用MIT许可证。详情请查看[LICENSE](LICENSE)文件。
+本项目原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，协议来源为 [the-shop/mitnc](https://github.com/the-shop/mitnc)。第三方组件保留各自的许可证与版权声明。
 
 ## 💬联系方式
 
